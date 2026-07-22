@@ -1,0 +1,279 @@
+/* ========================================
+   🚀 PORTFOLIO BOUKENTAR HABIB ALLAH
+   CSS MODERNE LED - Version Finale
+   ======================================== */
+
+/* === RESET === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0a0a0f;
+  color: #fff;
+  line-height: 1.6;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+
+/* === COLORS === */
+:root {
+  --neon-green: #00ff88;
+  --neon-cyan: #00ccff;
+  --card-bg: rgba(255,255,255,0.05);
+}
+.highlight {
+  background: linear-gradient(135deg, var(--neon-green), var(--neon-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* === NAVBAR === */
+.navbar {
+  position: fixed; top: 0; width: 100%;
+  background: rgba(10,10,15,0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000; padding: 1rem 0;
+  border-bottom: 2px solid var(--neon-green);
+}
+.navbar-container { display: flex; justify-content: space-between; align-items: center; }
+.logo a { font-size: 1.5rem; font-weight: 700; color: #fff; text-decoration: none; }
+.logo span { color: var(--neon-green); }
+.nav-menu { display: flex; list-style: none; gap: 1.5rem; }
+.nav-menu a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; position: relative; }
+.nav-menu a:hover { color: var(--neon-green); }
+.nav-menu a::after { content:''; position: absolute; bottom: -5px; left: 0; width: 0; height: 2px; background: var(--neon-green); transition: 0.3s; }
+.nav-menu a:hover::after { width: 100%; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.bar { width: 25px; height: 3px; background: var(--neon-green); }
+
+/* === HERO === */
+.hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 2rem 2rem; background: linear-gradient(135deg, #0a0a0f, #1a1a2e); }
+.hero-container { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; }
+.hero-title { font-size: 2.5rem; margin-bottom: 1rem; }
+.hero-subtitle { font-size: 1.5rem; color: var(--neon-cyan); margin-bottom: 1rem; }
+.hero-description { color: #aaa; margin-bottom: 2rem; }
+.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn { padding: 0.8rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; transition: 0.3s; display: inline-block; border: none; cursor: pointer; }
+.btn-primary { background: linear-gradient(135deg, var(--neon-green), var(--neon-cyan)); color: #0a0a0f; }
+.btn-primary:hover { box-shadow: 0 0 20px rgba(0,255,136,0.5); transform: translateY(-3px); }
+.btn-outline { border: 2px solid var(--neon-green); color: var(--neon-green); background: transparent; }
+.btn-outline:hover { background: rgba(0,255,136,0.1); box-shadow: 0 0 20px rgba(0,255,136,0.3); }
+.photo-wrapper { width: 300px; height: 300px; border-radius: 50%; border: 4px solid var(--neon-green); box-shadow: 0 0 30px rgba(0,255,136,0.4); overflow: hidden; margin: 0 auto; }
+.profile-photo { width: 100%; height: 100%; object-fit: cover; transition: 0.4s; }
+.photo-wrapper:hover .profile-photo { transform: scale(1.05); }
+
+/* === SECTIONS === */
+section { padding: 80px 0; }
+.section-title { text-align: center; font-size: 2rem; margin-bottom: 3rem; position: relative; display: inline-block; left: 50%; transform: translateX(-50%); }
+.section-title::after { content:''; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); width: 60px; height: 3px; background: var(--neon-green); box-shadow: 0 0 10px var(--neon-green); }
+
+/* === 🏨 HOTELS === */
+.hotels-section { background: #0f0f1a; }
+.hotels-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; justify-items: center; }
+.hotel-card { background: var(--card-bg); border-radius: 15px; padding: 2rem; text-align: center; border: 2px solid rgba(0,255,136,0.2); transition: 0.4s; width: 100%; max-width: 300px; }
+.hotel-card:hover { border-color: var(--neon-green); box-shadow: 0 0 25px rgba(0,255,136,0.4); transform: translateY(-8px); }
+.hotel-image { width: 150px; height: 150px; margin: 0 auto 1.5rem; background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(0,255,136,0.1)); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 3px solid var(--neon-green); overflow: hidden; position: relative; box-shadow: 0 0 30px rgba(0,255,136,0.5), inset 0 0 20px rgba(255,255,255,0.3); }
+.hotel-image::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(transparent, rgba(0,255,136,0.6), transparent 30%); animation: rotateLED 3s linear infinite; }
+@keyframes rotateLED { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.hotel-image img { width: 70%; height: 70%; object-fit: contain; transition: 0.3s; position: relative; z-index: 1; filter: brightness(1.2) contrast(1.1); }
+.hotel-card:hover .hotel-image { box-shadow: 0 0 40px rgba(0,255,136,0.8), inset 0 0 30px rgba(255,255,255,0.5); border-color: #00ff88; }
+.hotel-card:hover .hotel-image img { transform: scale(1.1); filter: brightness(1.4) contrast(1.2) drop-shadow(0 0 10px rgba(0,255,136,0.8)); }
+.hotel-overlay { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 70%); opacity: 0; transition: 0.3s; z-index: 0; }
+.hotel-card:hover .hotel-overlay { opacity: 1; }
+.hotel-name { font-size: 1.1rem; color: var(--neon-green); margin-bottom: 0.6rem; font-weight: 700; }
+.hotel-position { display: block; color: #fff; font-weight: 600; margin-bottom: 0.5rem; font-size: 0.95rem; }
+.hotel-year { display: inline-block; background: rgba(0,204,255,0.2); color: var(--neon-cyan); padding: 0.3rem 1rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; border: 1px solid rgba(0,204,255,0.3); }
+
+/* === 💻 PROGRAMMING === */
+.programming-section { background: #0a0a0f; }
+.programming-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; justify-items: center; }
+.tech-card { background: var(--card-bg); border-radius: 15px; padding: 2rem; text-align: center; border: 2px solid rgba(0,255,136,0.2); transition: 0.4s; width: 100%; max-width: 300px; }
+.tech-card:hover { border-color: var(--neon-green); box-shadow: 0 0 25px rgba(0,255,136,0.4); transform: translateY(-8px); }
+.tech-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+.tech-card h3 { color: #fff; margin-bottom: 0.5rem; }
+.tech-card p { color: #aaa; font-size: 0.95rem; margin-bottom: 1rem; }
+.tech-level { width: 100%; height: 8px; background: rgba(255,255,255,0.1); border-radius: 10px; overflow: hidden; }
+.tech-level span { display: block; height: 100%; width: 50% !important; /* ← AJOUTE !important */background: linear-gradient(90deg, var(--neon-green), var(--neon-cyan)); border-radius: 10px; box-shadow: 0 0 10px rgba(0,255,136,0.5); }
+/* === 🎓 EDUCATION - 8 CARTES AVEC PHOTOS === */
+.education-section { background: #0f0f1a; }
+.education-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; justify-items: center; }
+.edu-card-new { background: var(--card-bg); border-radius: 15px; padding: 2rem; text-align: center; border: 2px solid rgba(0,255,136,0.2); transition: 0.4s; width: 100%; max-width: 300px; position: relative; overflow: hidden; }
+.edu-card-new::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(0,255,136,0.1), transparent); transition: left 0.6s ease; }
+.edu-card-new:hover::before { left: 100%; }
+.edu-card-new:hover { border-color: var(--neon-green); box-shadow: 0 0 30px rgba(0,255,136,0.5); transform: translateY(-10px) scale(1.02); }
+
+.edu-image { width: 150px; height: 150px; margin: 0 auto 1.5rem; background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(0,255,136,0.1)); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 3px solid var(--neon-green); overflow: hidden; position: relative; box-shadow: 0 0 30px rgba(0,255,136,0.5), inset 0 0 20px rgba(255,255,255,0.3); }
+.edu-image::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(transparent, rgba(0,255,136,0.6), transparent 30%); animation: rotateEdu 3s linear infinite; }
+@keyframes rotateEdu { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.edu-image img { width: 70%; height: 70%; object-fit: contain; transition: 0.3s; position: relative; z-index: 1; filter: brightness(1.2) contrast(1.1); }
+.edu-card-new:hover .edu-image { box-shadow: 0 0 40px rgba(0,255,136,0.8), inset 0 0 30px rgba(255,255,255,0.5); border-color: #00ff88; }
+.edu-card-new:hover .edu-image img { transform: scale(1.1); filter: brightness(1.4) contrast(1.2) drop-shadow(0 0 15px rgba(0,255,136,0.8)); }
+.edu-overlay { position: absolute; inset: 0; background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 70%); opacity: 0; transition: 0.3s; z-index: 0; }
+.edu-card-new:hover .edu-overlay { opacity: 1; }
+
+.edu-info { position: relative; z-index: 1; }
+.edu-title { font-size: 1.1rem; color: var(--neon-green); margin-bottom: 0.6rem; font-weight: 700; min-height: 2.8rem; display: flex; align-items: center; justify-content: center; }
+.edu-school { color: #fff; font-size: 0.95rem; margin-bottom: 1rem; min-height: 3rem; display: flex; align-items: center; justify-content: center; }
+.edu-year-tag { display: inline-block; background: linear-gradient(135deg, rgba(0,255,136,0.2), rgba(0,204,255,0.2)); color: var(--neon-cyan); padding: 0.4rem 1.2rem; border-radius: 20px; font-size: 0.85rem; font-weight: 700; border: 1px solid rgba(0,255,136,0.3); margin-bottom: 0.5rem; box-shadow: 0 0 10px rgba(0,255,136,0.3); }
+.edu-badge { display: inline-block; background: linear-gradient(135deg, var(--neon-green), var(--neon-cyan)); color: #0a0a0f; padding: 0.3rem 1rem; border-radius: 15px; font-size: 0.8rem; font-weight: 700; margin-top: 0.5rem; box-shadow: 0 0 15px rgba(0,255,136,0.5); animation: pulseBadge 2s ease-in-out infinite; }
+@keyframes pulseBadge { 0%, 100% { transform: scale(1); box-shadow: 0 0 15px rgba(0,255,136,0.5); } 50% { transform: scale(1.05); box-shadow: 0 0 25px rgba(0,255,136,0.8); } }
+
+/* === 📧 CONTACT === */
+.contact-section { background: #0a0a0f; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 900px; margin: 0 auto; justify-items: center; }
+.contact-card { background: var(--card-bg); border-radius: 15px; padding: 2rem; text-align: center; border: 2px solid rgba(0,255,136,0.2); transition: 0.4s; width: 100%; max-width: 300px; }
+.contact-card:hover { border-color: var(--neon-green); box-shadow: 0 0 25px rgba(0,255,136,0.4); transform: translateY(-8px); }
+.contact-icon { font-size: 2.5rem; color: var(--neon-green); margin-bottom: 1rem; }
+.contact-card h4 { color: #fff; margin-bottom: 0.5rem; }
+.contact-card p { color: #aaa; }
+
+/* === FOOTER === */
+.footer { background: #050508; padding: 2rem; text-align: center; border-top: 1px solid rgba(0,255,136,0.2); }
+.footer p { color: #666; font-size: 0.9rem; }
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .hero-container { grid-template-columns: 1fr; text-align: center; }
+  .hero-buttons { justify-content: center; }
+  .photo-wrapper { width: 250px; height: 250px; }
+  .hamburger { display: flex; }
+  .nav-menu { position: fixed; left: -100%; top: 70px; flex-direction: column; background: rgba(10,10,15,0.98); width: 100%; text-align: center; transition: 0.3s; padding: 2rem 0; }
+  .nav-menu.active { left: 0; }
+  .hotels-grid, .programming-grid, .education-grid { grid-template-columns: 1fr; }
+  .hotel-card, .tech-card, .edu-card-new, .contact-card { max-width: 100%; }
+}
+@media (max-width: 480px) {
+  .hero, section { padding: 60px 1rem; }
+  .container { padding: 0 1rem; }
+  .hero-title { font-size: 1.8rem; }
+  .hero-subtitle { font-size: 1.2rem; }
+  .section-title { font-size: 1.5rem; }
+  .photo-wrapper { width: 200px; height: 200px; }
+}
+
+/* === 🪪 LICENSES (PERMIS) - VERSION COMPACTE === */
+.licenses-section { 
+  background: #0a0a0f; 
+  padding: 80px 0; 
+}
+.licenses-grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 1.5rem; 
+  justify-items: center; 
+}
+.license-card { 
+  background: var(--card-bg); 
+  border-radius: 15px; 
+  padding: 1.5rem 1rem; /* ← PLUS PETIT */
+  text-align: center; 
+  border: 2px solid rgba(0,255,136,0.2); 
+  transition: 0.4s; 
+  width: 100%; 
+  max-width: 250px; /* ← COMME TECH-CARD */
+  position: relative; 
+  overflow: hidden;
+}
+.license-card::before { 
+  content: ''; 
+  position: absolute; 
+  top: 0; left: -100%; 
+  width: 100%; height: 100%; 
+  background: linear-gradient(90deg, transparent, rgba(0,255,136,0.1), transparent); 
+  transition: left 0.6s ease; 
+}
+.license-card:hover::before { left: 100%; }
+.license-card:hover { 
+  border-color: var(--neon-green); 
+  box-shadow: 0 0 20px rgba(0,255,136,0.4); /* ← PLUS PETIT */
+  transform: translateY(-5px); /* ← MOINS HAUT */
+}
+
+/* Image plus petite */
+.license-image { 
+  width: 150px; height: 150px; /* ← PLUS PETIT (était 100px) */
+  margin: 0 auto 1rem; /* ← MOINS D'ESPACE */
+  background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(0,255,136,0.1)); 
+  border-radius: 50%; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  border: 3px solid var(--neon-green); 
+  overflow: hidden; 
+  position: relative; 
+  box-shadow: 0 0 40px rgba(0,255,136,0.4); /* ← PLUS PETIT */
+}
+.license-image::before { 
+  content: ''; 
+  position: absolute; 
+  top: -50%; left: -50%; 
+  width: 200%; height: 200%; 
+  background: conic-gradient(transparent, rgba(0,255,136,0.6), transparent 30%); 
+  animation: rotateLicense 3s linear infinite; 
+}
+@keyframes rotateLicense { 
+  0% { transform: rotate(0deg); } 
+  100% { transform: rotate(360deg); } 
+}
+.license-image img { 
+  width: 60%; height: 60%; /* ← PLUS PETIT */
+  object-fit: contain; 
+  transition: 0.3s; 
+  position: relative; z-index: 1; 
+}
+.license-card:hover .license-image { 
+  box-shadow: 0 0 30px rgba(0,255,136,0.6); 
+  transform: scale(1.05); /* ← MOINS ZOOM */
+}
+.license-card:hover .license-image img { 
+  transform: scale(1.1); 
+}
+.license-overlay { 
+  position: absolute; inset: 0; 
+  background: radial-gradient(circle, rgba(255,255,255,0.4), transparent 70%); 
+  opacity: 0; transition: 0.3s; z-index: 0; 
+}
+.license-card:hover .license-overlay { opacity: 1; }
+
+/* Info plus compacte */
+.license-info { position: relative; z-index: 1; }
+.license-name { 
+  font-size: 1rem; /* ← PLUS PETIT (était 1.1rem) */
+  color: var(--neon-green); 
+  margin-bottom: 0.4rem; /* ← MOINS D'ESPACE */
+  font-weight: 700; 
+}
+.license-desc { 
+  color: #888; /* ← PLUS CLAIR */
+  font-size: 0.85rem; /* ← PLUS PETIT */
+  margin-bottom: 0.8rem; 
+  min-height: 2rem; /* ← PLUS PETIT */
+}
+.license-status { 
+  display: inline-block; 
+  padding: 0.25rem 0.8rem; /* ← PLUS PETIT */
+  border-radius: 15px; 
+  font-size: 0.75rem; /* ← PLUS PETIT */
+  font-weight: 600; 
+  margin-bottom: 0.4rem; 
+}
+.license-status.obtained { 
+  background: rgba(0,255,136,0.2); 
+  color: var(--neon-green); 
+  border: 1px solid rgba(0,255,136,0.3); 
+}
+.license-status.pending { 
+  background: rgba(0,204,255,0.2); 
+  color: var(--neon-cyan); 
+  border: 1px solid rgba(0,204,255,0.3); 
+}
+.license-status.future { 
+  background: rgba(255,255,255,0.1); 
+  color: #aaa; 
+  border: 1px solid rgba(255,255,255,0.2); 
+}
+.license-year { 
+  display: block; 
+  color: #666; 
+  font-size: 0.8rem; 
+  font-weight: 500; 
+}

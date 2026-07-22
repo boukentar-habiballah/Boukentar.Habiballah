@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BOUKENTAR HABIB ALLAH - Portfolio</title>
+  
+  <!-- ✅ Liens CDN CORRIGÉS (sans espaces) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <div class="logo">
+        <a href="#home">BOUKENTAR <span>HABIB ALLAH</span></a>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#hotels">Hôtellerie</a></li>
+        <li><a href="#programming">Développement</a></li>
+        <li><a href="#education">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Bonjour, je suis <span class="highlight">Boukentar Habib Allah</span></h1>
+        <h2 class="hero-subtitle">Développeur Full Stack & Responsable Économat</h2>
+        <p class="hero-description">Double expertise : gestion hôtelière depuis 2016 et développement web moderne.</p>
+        <div class="hero-buttons">
+          <a href="#hotels" class="btn btn-primary">Voir mon parcours</a>
+          <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="photo-wrapper">
+          <img src="images/BOUKENTAR.jpg" alt="Boukentar Habib Allah" class="profile-photo" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🏨 SECTION HÔTELLERIE - 6 CARTES -->
+  <section id="hotels" class="hotels-section">
+    <div class="container">
+      <h2 class="section-title">Mon <span class="highlight">Parcours Hôtelier</span></h2>
+      <div class="hotels-grid">
+        
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/1280px-Radisson_Blu_logo.svg.png" alt="Radisson Blu" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Radisson Blu Marrakech</h3>
+            <span class="hotel-position">Responsable Économat</span>
+            <span class="hotel-year">2016 - Présent</span>
+          </div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/selman-logo-png_seeklogo-611775.png" alt="Selman" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Hôtel Selman Marrakech</h3>
+            <span class="hotel-position">Assistant Gestion</span>
+            <span class="hotel-year">2014 - 2016</span>
+          </div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/pullman-hotels-and-resorts-logo-png_seeklogo-402781.png" alt="Pullman" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Hôtel Pullman Marrakech</h3>
+            <span class="hotel-position">Valet Chamber</span>
+            <span class="hotel-year">2011 - 2014</span>
+          </div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/Sofitel-logo.jpg" alt="Sofitel" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Hôtel Sofitel Marrakech</h3>
+            <span class="hotel-position">Valet Chamber</span>
+            <span class="hotel-year">2009 - 2011</span>
+          </div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/samiramis.jpg" alt="Samiramis" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Hôtel Samiramis Kenzi</h3>
+            <span class="hotel-position">Valet Chamber</span>
+            <span class="hotel-year">2008 - 2009</span>
+          </div>
+        </div>
+
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="images/Club_Med_Logo_Blu.png" alt="Club Med" onerror="this.src='https://via.placeholder.com/90/00ff88/000?text=🏨'">
+            <div class="hotel-overlay"></div>
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Hôtel Club Med </h3>
+            <span class="hotel-position">Valet Chamber</span>
+            <span class="hotel-year">2008 - 2009</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 💻 SECTION PROGRAMMATION -->
+  <section id="programming" class="programming-section">
+    <div class="container">
+      <h2 class="section-title">Mes <span class="highlight">Compétences Techniques</span></h2>
+      <div class="programming-grid">
+        <div class="tech-card">
+          <i class="devicon-react-original colored tech-icon"></i>
+          <h3>React.js</h3>
+          <p>Applications web modernes et interactives</p>
+          <div class="tech-level"><span style="width:90%"></span></div>
+        </div>
+        <div class="tech-card">
+          <i class="devicon-php-plain colored tech-icon"></i>
+          <h3>PHP</h3>
+          <p>Backend robuste et APIs REST</p>
+          <div class="tech-level"><span style="width:85%"></span></div>
+        </div>
+        <div class="tech-card">
+          <i class="devicon-mysql-plain colored tech-icon"></i>
+          <h3>MySQL</h3>
+          <p>Bases de données optimisées</p>
+          <div class="tech-level"><span style="width:85%"></span></div>
+        </div>
+        <div class="tech-card">
+          <i class="devicon-javascript-plain colored tech-icon"></i>
+          <h3>JavaScript</h3>
+          <p>Interactivité et logique frontend</p>
+          <div class="tech-level"><span style="width:87%"></span></div>
+        </div>
+        <div class="tech-card">
+          <i class="devicon-css3-plain colored tech-icon"></i>
+          <h3>CSS3</h3>
+          <p>Design responsive et animations</p>
+          <div class="tech-level"><span style="width:88%"></span></div>
+        </div>
+        <div class="tech-card">
+          <i class="devicon-html5-plain colored tech-icon"></i>
+          <h3>HTML5</h3>
+          <p>Structure sémantique et accessibilité</p>
+          <div class="tech-level"><span style="width:92%"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🎓 SECTION FORMATION - 8 CARTES AVEC PHOTOS -->
+  <section id="education" class="education-section">
+    <div class="container">
+      <h2 class="section-title">Ma <span class="highlight">Formation</span></h2>
+      <div class="education-grid">
+        
+        <!-- Carte 1 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/Logo_fede_2016_.png" alt="Licence Pro" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🎓'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Licence Professionnelle</h3>
+            <p class="edu-school">Développement Web - FEDE</p>
+            <span class="edu-year-tag">2025 - 2026</span>
+            <span class="edu-badge">En cours</span>
+          </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/sagim.png" alt="Formation Technique" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=💻'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title"> Technicien Spécialisé  </h3>
+            <p class="edu-school">Développement Informatiques </p>
+            <span class="edu-year-tag">2023 - 2025</span>
+            <span class="edu-badge">Certifié</span>
+          </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/GAD PNG.png" alt="Baccalauréat" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=📚'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Formation  </h3>
+            <p class="edu-school">Maintenance Informatique - GAD ACADEMY</p>
+            <span class="edu-year-tag">2022 - 2021</span>
+            <span class="edu-badge">Certifié</span>
+          </div>
+        </div>
+
+        <!-- Carte 4 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/atlantique.png" alt="React.js" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=⚛️'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Formation</h3>
+            <p class="edu-school">Diagnostic Electronique Automobile</p>
+            <span class="edu-year-tag">2022 - 2021</span>
+            <span class="edu-badge">Certifié</span>
+          </div>
+        </div>
+
+        <!-- Carte 5 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/Ministere-De-LEducation.png" alt="Baccalauréat" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🐘'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Baccalauréat</h3>
+            <p class="edu-school">Science Humaine</p>
+            <span class="edu-year-tag">2020 - 2021</span>
+            <span class="edu-badge">Obtenu </span>
+          </div>
+        </div>
+
+        <!-- Carte 6 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/OFPPT PNG.png" alt="UI/UX" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🎨'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Diplome Technicien</h3>
+            <p class="edu-school">Employe D'étages</p>
+            <span class="edu-year-tag">2011 - 2010</span>
+            <span class="edu-badge">Certifié</span>
+          </div>
+        </div>
+
+        <!-- Carte 7 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/formation7.jpg" alt="Gestion Hôtelière" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🏨'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Gestion Hôtelière</h3>
+            <p class="edu-school">Institut de Tourisme</p>
+            <span class="edu-year-tag">2015</span>
+            <span class="edu-badge">Certifié</span>
+          </div>
+        </div>
+
+        <!-- Carte 8 -->
+        <div class="edu-card-new">
+          <div class="edu-image">
+            <img src="images/Ministere-De-LEducation.png" alt="Management" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=👥'">
+            <div class="edu-overlay"></div>
+          </div>
+          <div class="edu-info">
+            <h3 class="edu-title">Baccalauréat</h3>
+            <p class="edu-school">Science Mathématique </p>
+            <span class="edu-year-tag">2006 -2005</span>
+            <span class="edu-badge">Obtenu</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+      <!-- 🪪 SECTION PERMIS DE CONDUIRE - 7 CARTES AVEC PHOTOS -->
+<section id="licenses" class="licenses-section">
+  <div class="container">
+    <h2 class="section-title">Mes <span class="highlight">Permis de Conduire</span></h2>
+    <div class="licenses-grid">
+      
+      <!-- Carte 1: Permis B -->
+      <div class="license-card">
+        <div class="license-image">
+          <img src="images/semi camion.png" alt="Permis B" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🚗'">
+          <div class="license-overlay"></div>
+        </div>
+        <div class="license-info">
+          <h3 class="license-name">Permis C</h3>
+          <p class="license-desc">Semi-Camion </p>
+          <span class="license-status obtained">✅ Obtenu</span>
+          <span class="license-year">2018</span>
+        </div>
+      </div>
+
+      <!-- Carte 2: Permis A -->
+      <div class="license-card">
+        <div class="license-image">
+          <img src="images/-jcb.png" alt="Permis A" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🏍️'">
+          <div class="license-overlay"></div>
+        </div>
+        <div class="license-info">
+          <h3 class="license-name">JCB</h3>
+          <p class="license-desc">Motos toutes cylindrées</p>
+          <span class="license-status obtained">✅ Obtenu</span>
+          <span class="license-year">2019</span>
+        </div>
+      </div>
+
+      <!-- Carte 3: Permis C -->
+      <div class="license-card">
+        <div class="license-image">
+          <img src="images/tracto.png" alt="Permis C" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🚚'">
+          <div class="license-overlay"></div>
+        </div>
+        <div class="license-info">
+          <h3 class="license-name">Permis C2 </h3>
+          <p class="license-desc">TRACTO</p>
+          <span class="license-status pending">✅ Obtenu</span>
+          <span class="license-year">2026</span>
+        </div>
+      </div>
+
+      <!-- Carte 4: Permis D -->
+      <div class="license-card">
+        <div class="license-image">
+          <img src="images/chariot-elevateur-orange_162378-7095.avif" alt="Permis D" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🚌'">
+          <div class="license-overlay"></div>
+        </div>
+        <div class="license-info">
+          <h3 class="license-name">Permis C1</h3>
+          <p class="license-desc">CHARIOT</p>
+          <span class="license-status future">✅ Obtenu</span>
+          <span class="license-year">2027</span>
+        </div>
+      </div>
+
+      <!-- Carte 5: Permis BE -->
+      <div class="license-card">
+        <div class="license-image">
+          <img src="images/car.png" alt="Permis BE" onerror="this.src='https://via.placeholder.com/100/00ff88/000?text=🚛'">
+          <div class="license-overlay"></div>
+        </div>
+        <div class="license-info">
+          <h3 class="license-name">Permis B</h3>
+          <p class="license-desc">Voiture </p>
+          <span class="license-status obtained">✅ Obtenu</span>
+          <span class="license-year">2020</span>
+        </div>
+      </div>
+
+     
+    </div>
+  </div>
+</section>
+
+  </section>
+
+  <!-- 📧 CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <h2 class="section-title">Me <span class="highlight">Contacter</span></h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <i class="fas fa-envelope contact-icon"></i>
+          <h4>Email</h4>
+          <p>boukentar.habiballah@gmail.com</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-phone contact-icon"></i>
+          <h4>Téléphone</h4>
+          <p>+212 614 544 093</p>
+        </div>
+        <div class="contact-card">
+          <i class="fas fa-map-marker-alt contact-icon"></i>
+          <h4>Localisation</h4>
+          <p>Ben Salih, Derb Dchicha N°10<br>Médina, Marrakech, Maroc</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Boukentar Habib Allah - Tous droits réservés 🇲🇦</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
